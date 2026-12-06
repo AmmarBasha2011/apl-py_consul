@@ -1,6 +1,6 @@
 """مولّد تلقائياً — مكتبة py_consul لـ APL.
 
-مكتبة consul للغة APL.
+مكتبة py_consul — مكتبة consul للغة APL للغة APL.
 
 كل الأسماء وُلّدت آلياً من معرّفات الحزمة الحقيقية consul، وتُرجم كل اسم إلى مسار
 Python كامل. كل عنصر يشير إلى كائن Python حقيقي في الحزمة.
@@ -173,14 +173,6 @@ PY_CONSUL_FUNCS = {
     "كونسول_تشيك_تشيك_سكريبت": "consul.check.Check.script",
     "كونسول_تشيك_تشيك_مدة_حياة": "consul.check.Check.ttl",
     "كونسول_تشيك_تشيك_هتب": "consul.check.Check.http",
-    "كونسول_تورنادو_HTTP_كلينت": "consul.tornado.HTTPClient",
-    "كونسول_تورنادو_HTTP_كلينت_احذف": "consul.tornado.HTTPClient.delete",
-    "كونسول_تورنادو_HTTP_كلينت_بوت": "consul.tornado.HTTPClient.put",
-    "كونسول_تورنادو_HTTP_كلينت_بوست": "consul.tornado.HTTPClient.post",
-    "كونسول_تورنادو_HTTP_كلينت_جلب": "consul.tornado.HTTPClient.get",
-    "كونسول_تورنادو_HTTP_كلينت_ريسبونس": "consul.tornado.HTTPClient.response",
-    "كونسول_تورنادو_كونسول": "consul.tornado.Consul",
-    "كونسول_تورنادو_كونسول_كونيكت": "consul.tornado.Consul.connect",
     "كونسول_رد_نداء_CB": "consul.callback.CB",
     "كونسول_رد_نداء_CB_بولين": "consul.callback.CB.boolean",
     "كونسول_رد_نداء_CB_بيناري": "consul.callback.CB.binary",
@@ -221,12 +213,12 @@ PY_CONSUL_CONSTS = {
     "كونسول_ستد_افتراضي_مهلة": "consul.std.DEFAULT_TIMEOUT",
 }
 
-IMPORT_MODULES = ['consul', 'consul.aio', 'consul.api.acl', 'consul.api.acl.auth_method', 'consul.api.acl.binding_rule', 'consul.api.acl.policy', 'consul.api.acl.role', 'consul.api.acl.templated_policy', 'consul.api.acl.token', 'consul.api.agent', 'consul.api.catalog', 'consul.api.config', 'consul.api.connect', 'consul.api.coordinates', 'consul.api.discovery_chain', 'consul.api.event', 'consul.api.health', 'consul.api.kv', 'consul.api.operator', 'consul.api.query', 'consul.api.session', 'consul.api.snapshot', 'consul.api.status', 'consul.api.txn', 'consul.base', 'consul.callback', 'consul.check', 'consul.exceptions', 'consul.std', 'consul.tornado']
+IMPORT_MODULES = ['consul', 'consul.aio', 'consul.api.acl', 'consul.api.acl.auth_method', 'consul.api.acl.binding_rule', 'consul.api.acl.policy', 'consul.api.acl.role', 'consul.api.acl.templated_policy', 'consul.api.acl.token', 'consul.api.agent', 'consul.api.catalog', 'consul.api.config', 'consul.api.connect', 'consul.api.coordinates', 'consul.api.discovery_chain', 'consul.api.event', 'consul.api.health', 'consul.api.kv', 'consul.api.operator', 'consul.api.query', 'consul.api.session', 'consul.api.snapshot', 'consul.api.status', 'consul.api.txn', 'consul.base', 'consul.callback', 'consul.check', 'consul.exceptions', 'consul.std']
 IMPORT_CHECK = r"(?<![\w.])(?:consul)\."
 IMPORT_STATEMENT = "import " + ", ".join(IMPORT_MODULES)
 
 PY_CONSUL_HELP = [
-    "# py_consul - مكتبة consul للغة APL",
+    "# py_consul - مكتبة py_consul — مكتبة consul للغة APL للغة APL",
 ]
 
 _PY_CONSUL_TOKEN = re.compile(
