@@ -24,7 +24,7 @@ pip install py-consul
 
 ## الكلمات اللي بتضيفها
 
-**207 عنصراً عربياً** (الدوال: 203، الثوابت: 4).
+**199 عنصراً عربياً** (الدوال: 195، الثوابت: 4).
 
 | الكلمة | تقابل في Python | النوع |
 |---|---|---|
@@ -192,14 +192,6 @@ pip install py-consul
 | `كونسول_تشيك_تشيك_سكريبت` | `consul.check.Check.script` | دالة |
 | `كونسول_تشيك_تشيك_مدة_حياة` | `consul.check.Check.ttl` | دالة |
 | `كونسول_تشيك_تشيك_هتب` | `consul.check.Check.http` | دالة |
-| `كونسول_تورنادو_HTTP_كلينت` | `consul.tornado.HTTPClient` | دالة |
-| `كونسول_تورنادو_HTTP_كلينت_احذف` | `consul.tornado.HTTPClient.delete` | دالة |
-| `كونسول_تورنادو_HTTP_كلينت_بوت` | `consul.tornado.HTTPClient.put` | دالة |
-| `كونسول_تورنادو_HTTP_كلينت_بوست` | `consul.tornado.HTTPClient.post` | دالة |
-| `كونسول_تورنادو_HTTP_كلينت_جلب` | `consul.tornado.HTTPClient.get` | دالة |
-| `كونسول_تورنادو_HTTP_كلينت_ريسبونس` | `consul.tornado.HTTPClient.response` | دالة |
-| `كونسول_تورنادو_كونسول` | `consul.tornado.Consul` | دالة |
-| `كونسول_تورنادو_كونسول_كونيكت` | `consul.tornado.Consul.connect` | دالة |
 | `كونسول_رد_نداء_CB` | `consul.callback.CB` | دالة |
 | `كونسول_رد_نداء_CB_بولين` | `consul.callback.CB.boolean` | دالة |
 | `كونسول_رد_نداء_CB_بيناري` | `consul.callback.CB.binary` | دالة |
