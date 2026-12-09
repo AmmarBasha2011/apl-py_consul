@@ -1,20 +1,20 @@
 {
-  "name": "py_consul",
-  "package": "py-consul",
-  "version": "1.0.0",
-  "title": "مكتبة py_consul — مكتبة consul للغة APL للغة APL",
-  "description": "مكتبة consul للغة APL. كلمات عربية للغة APL تلف حزمة consul.",
-  "entry": "py_consul_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "py-consul"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "py_consul"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-py_consul"
+ "name": "py_consul",
+ "package": "py-consul",
+ "version": "1.0.0",
+ "title": "مكتبة py_consul للغة APL",
+ "description": "مكتبة consul للغة APL. كلمات عربية للغة APL تلف حزمة consul.",
+ "entry": "py_consul_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "py-consul"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "py_consul"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-py_consul"
 }
